@@ -1,0 +1,17 @@
+spring:
+  data:
+    mongodb:
+      uri: ${MONGO_URI}
+      database: employeeManagementDB
+      auto-index-creation: true
+  application:
+    name: employeeManagementSystem
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiration-ms: 86400000
+springdoc:
+  swagger-ui:
+    path: ${SWAGGER_PATH}
+
